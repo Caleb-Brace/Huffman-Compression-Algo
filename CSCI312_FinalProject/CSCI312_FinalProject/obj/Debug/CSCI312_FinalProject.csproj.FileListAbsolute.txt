@@ -1,0 +1,7 @@
+C:\Users\T0ken\Documents\Davenport\CSCI312\CSCI312_FinalProject\CSCI312_FinalProject\bin\Debug\CSCI312_FinalProject.exe.config
+C:\Users\T0ken\Documents\Davenport\CSCI312\CSCI312_FinalProject\CSCI312_FinalProject\bin\Debug\CSCI312_FinalProject.exe
+C:\Users\T0ken\Documents\Davenport\CSCI312\CSCI312_FinalProject\CSCI312_FinalProject\bin\Debug\CSCI312_FinalProject.pdb
+C:\Users\T0ken\Documents\Davenport\CSCI312\CSCI312_FinalProject\CSCI312_FinalProject\obj\Debug\CSCI312_FinalProject.csproj.AssemblyReference.cache
+C:\Users\T0ken\Documents\Davenport\CSCI312\CSCI312_FinalProject\CSCI312_FinalProject\obj\Debug\CSCI312_FinalProject.csproj.CoreCompileInputs.cache
+C:\Users\T0ken\Documents\Davenport\CSCI312\CSCI312_FinalProject\CSCI312_FinalProject\obj\Debug\CSCI312_FinalProject.exe
+C:\Users\T0ken\Documents\Davenport\CSCI312\CSCI312_FinalProject\CSCI312_FinalProject\obj\Debug\CSCI312_FinalProject.pdb
